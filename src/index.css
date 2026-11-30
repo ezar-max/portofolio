@@ -1,0 +1,67 @@
+@import "tailwindcss" source("../src");
+@source "../index.html";
+
+@theme {
+  --font-display: "Exo 2", sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    background-color: #09090B;
+    color: #f4f4f5;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Obsidian-titanium automotive studio backdrop */
+.studio-theme-bg {
+  background:
+    radial-gradient(circle at 66% 36%, rgba(161, 161, 170, 0.1) 0%, rgba(39, 39, 42, 0.55) 36%, rgba(9, 9, 11, 0.96) 76%, #09090B 100%),
+    linear-gradient(180deg, #09090B 0%, #121215 55%, #09090B 100%);
+}
+
+/* Custom motorsport typography utilities */
+.font-motorsport {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+}
+
+/* Subtle custom scrollbar inside modal sections */
+.garage-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.garage-scroll::-webkit-scrollbar-track {
+  background: rgba(226, 232, 240, 0.6);
+}
+.garage-scroll::-webkit-scrollbar-thumb {
+  background: rgba(37, 99, 235, 0.45);
+  border-radius: 9999px;
+}
